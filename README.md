@@ -2,7 +2,9 @@
 
 A free, open-source browser editor for laying out Hebrew books with niqqud, cantillation, commentary, images, and printable pages. The interface is in Hebrew and runs from one HTML file.
 
-![An example Hebrew book page](docs/images/book-page.png)
+![Between the Letters: an editable two-page Hebrew folio](examples/between-the-letters/showcase-preview.png)
+
+Try **[בין האותיות · Between the Letters](examples/between-the-letters/)**, a two-page showcase with shaped commentary around a central alef, an attached word gloss, and embedded open-source Hebrew fonts. [Download the editable project](examples/between-the-letters/between-the-letters.book?raw=true) or [view the PDF](examples/between-the-letters/between-the-letters.pdf).
 
 ## Start using it
 
