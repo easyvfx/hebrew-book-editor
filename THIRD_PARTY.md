@@ -1,6 +1,6 @@
 # Third-party components and example material
 
-The main application does not bundle third-party font files as standalone assets. The optional `examples/between-the-letters/between-the-letters.book` project embeds unchanged Frank Ruhl Libre and Heebo font bytes, distributed under the SIL Open Font License 1.1. Their full notices are included in that example's `fonts/` folder.
+No third-party font files are bundled as standalone assets.
 
 | Component | How it is used | Upstream |
 | --- | --- | --- |
